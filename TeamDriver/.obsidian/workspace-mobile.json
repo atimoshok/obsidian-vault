@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Собеседования/26.12.03_Конструктор_Ваймер/План собеседования.md",
+                "file": "DevRel/Kitchen Talk 2026/Текст письма.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "План собеседования"
+              "title": "Текст письма"
             }
           }
         ]
@@ -114,7 +114,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Собеседования/26.12.03_Конструктор_Ваймер/План собеседования.md",
+            "file": "DevRel/Kitchen Talk 2026/Текст письма.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -172,6 +172,11 @@
   },
   "active": "d4dbb39d94d8a76e",
   "lastOpenFiles": [
+    "Собеседования/26.12.03_Конструктор_Ваймер/План собеседования.md",
+    "DevRel/Kitchen Talk 2026/Текст письма.md",
+    "DevRel/Kitchen Talk 2026/2F2E9128-F901-4618-9429-93F85CC4ADD6.jpg",
+    "DevRel/Kitchen Talk 2026/D84F04EC-7402-46E4-A99B-10974525A38E.PNG",
+    "DevRel/Kitchen Talk 2026",
     "Собеседования/26.12.01_Конструктор_Тищенко/План собеседования.md",
     "Retrospective/26.11.27_Оценка в человеко-днях_2/Summary.md",
     "Retrospective/26.11.27_Оценка в человеко-днях_2/IMG_4427.jpg",
@@ -196,7 +201,6 @@
     "Community TD/26.11.12_Метод 5 почему_Коучинговые вопросы",
     "Community TD/26.10.15_Возврат группы к теме и обсуждение проблем-решений/Full transcript.md",
     "Опрос о проверке технологий/Сиреневая/03.11_Вопросы по технологиям_Хорохордин.m4a",
-    "Опрос о проверке технологий/Сиреневая/Без названия",
     "Retrospective/26.10.30_Помощь тестировщику/IMG_4266.jpg",
     "Retrospective/26.10.30_Помощь тестировщику/IMG_4267.jpg",
     "Retrospective/26.10.30_Помощь тестировщику/IMG_4268.jpg",
@@ -214,10 +218,6 @@
     "Retrospective/26.08.21_Цели спринта/Full transcript.md",
     "Community TD/26.08.20_Подготовка ретроспективы по целям спринта/Full transcript.md",
     "Community TD/26.08.20_Подготовка ретроспективы по целям спринта/Summary.md",
-    "Community TD/26.08.13_Метрики/Summary.md",
-    "Community TD/26.08.13_Метрики/Full transcript.md",
-    "IMG_1777.jpeg",
-    "Чек-лист ухода из бара/Чек-лист ухода из бара.png",
-    "Чек-лист ухода из бара/F14BF96D-DB17-48CC-BB7C-12C78EB13D4F.jpeg"
+    "IMG_1777.jpeg"
   ]
 }
