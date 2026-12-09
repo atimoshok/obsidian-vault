@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/ИТ проекта.md",
+                "file": "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/Сценарий.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ИТ проекта"
+              "title": "Сценарий"
             }
           }
         ]
@@ -195,12 +195,13 @@
   },
   "active": "52ef0efba1596f51",
   "lastOpenFiles": [
-    "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/История проекта на Space.md",
-    "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/ИТ проекта.md",
     "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/План ретро после общения с Борисовым.md",
+    "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/Сценарий.md",
+    "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/План.md",
+    "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/ИТ проекта.md",
+    "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/История проекта на Space.md",
     "TeamDriver/Retrospective/Чек-лист подготовки к ретро.md",
     "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/Summary_Запрос от Борисова.md",
-    "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/План.md",
     "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/09.12_Подготовка_Разговор Борисовым.m4a",
     "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/Запрос от Борисова.md",
     "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/Письмо от Баулина.md",
@@ -239,7 +240,6 @@
     "TeamDriver/Retrospective/26.10.30_Помощь тестировщику/IMG_4267.jpg",
     "TeamDriver/Retrospective/26.10.30_Помощь тестировщику/IMG_4266.jpg",
     "TeamDriver/Community TD/26.11.19_ИПР синхрон_Итоги ретро метрики/Summary.md",
-    "TeamDriver/Retrospective/26.10.30_Помощь тестировщику/Full transcript.md",
-    "TeamDriver/Retrospective/26.11.18_Оценка в человеко-днях/Summary.md"
+    "TeamDriver/Retrospective/26.10.30_Помощь тестировщику/Full transcript.md"
   ]
 }
