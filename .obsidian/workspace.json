@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/Сценарий.md",
+                "file": "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/Сценарий_1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Сценарий"
+              "title": "Сценарий_1"
             }
           }
         ]
@@ -195,8 +195,10 @@
   },
   "active": "52ef0efba1596f51",
   "lastOpenFiles": [
-    "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/План ретро после общения с Борисовым.md",
     "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/Сценарий.md",
+    "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/Сценарий_1.md",
+    "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/26.12.10_Сценарий ретро_Сроки замены SKY в РС-У3.docx",
+    "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/План ретро после общения с Борисовым.md",
     "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/План.md",
     "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/ИТ проекта.md",
     "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/История проекта на Space.md",
@@ -228,7 +230,6 @@
     "TeamDriver/Собеседования/26.12.03_Конструктор_Ваймер/Первый созвон (инфа от HR).md",
     "TeamDriver/Собеседования/26.12.03_Конструктор_Ваймер/Резюме.md",
     "TeamDriver/Собеседования/26.12.01_Конструктор_Тищенко/План собеседования.md",
-    "TeamDriver/Собеседования/26.12.03_Конструктор_Ваймер",
     "TeamDriver/Собеседования/26.12.01_Конструктор_Тищенко/Сопроводительное.md",
     "TeamDriver/Retrospective/26.11.27_Оценка в человеко-днях_2/Summary.md",
     "TeamDriver/Собеседования/26.11.26_Конструктор_Красная/План собеседования.md",
@@ -239,7 +240,6 @@
     "TeamDriver/Собеседования/26.11.26_Конструктор_Красная/Сопроводительное.md",
     "TeamDriver/Retrospective/26.10.30_Помощь тестировщику/IMG_4267.jpg",
     "TeamDriver/Retrospective/26.10.30_Помощь тестировщику/IMG_4266.jpg",
-    "TeamDriver/Community TD/26.11.19_ИПР синхрон_Итоги ретро метрики/Summary.md",
-    "TeamDriver/Retrospective/26.10.30_Помощь тестировщику/Full transcript.md"
+    "TeamDriver/Community TD/26.11.19_ИПР синхрон_Итоги ретро метрики/Summary.md"
   ]
 }
