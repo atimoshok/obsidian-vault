@@ -11,10 +11,14 @@
             "id": "52ef0efba1596f51",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "TeamDriver/ОС от команды по итогам ИС.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Новая вкладка"
+              "title": "ОС от команды по итогам ИС"
             }
           }
         ]
@@ -189,8 +193,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "80092dcbc227a0b4",
+  "active": "52ef0efba1596f51",
   "lastOpenFiles": [
+    "TeamDriver/Словарь терминов для ИИ 1.md",
+    "TeamDriver/Retrospective/26.11.18_Оценка в человеко-днях/Флипчарт.md",
+    "TeamDriver/Retrospective/26.11.18_Оценка в человеко-днях/IMG_4360.jpeg",
+    "TeamDriver/Retrospective/26.11.18_Оценка в человеко-днях/Summary.md",
+    "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/Транскрипция ретроспективы.md",
+    "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/Summary_Ретроспектива_РС-У3.md",
+    "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/11.12_Ретро_Сроки замены SKY в РС-У3_2.m4a",
+    "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/11.12_Ретро_Сроки замены SKY в РС-У3_1.m4a",
+    "TeamDriver/Пост о завершении проекта на блог/Без названия",
     "TeamDriver/Обучение фреймворку/Фреймворк от Борисова/ч1_Жизненый цикл проекта разработки/IMG_4731.jpg",
     "TeamDriver/Обучение фреймворку/Фреймворк от Борисова/ч1_Жизненый цикл проекта разработки/IMG_4730.jpg",
     "TeamDriver/Обучение фреймворку/Фреймворк от Борисова/ч1_Жизненый цикл проекта разработки/IMG_4729.jpg",
@@ -207,11 +220,8 @@
     "TeamDriver/Обучение фреймворку/Фреймворк от Борисова/Жизненый цикл проекта разработки В 01_25.xlsx",
     "TeamDriver/Обучение фреймворку/Фреймворк от Борисова/UR Kanban portfolio V01 26.docx",
     "TeamDriver/Обучение фреймворку/Фреймворк от Борисова/14.12_Фреймворк от Борисова_1.m4a",
-    "TeamDriver/Обучение фреймворку/Фреймворк от Борисова",
     "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/Сценарий_1.md",
-    "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/10.12_Community TD_Обсуждение сценария ретро.m4a",
     "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/Сценарий.md",
-    "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/26.12.10_Сценарий ретро_Сроки замены SKY в РС-У3.docx",
     "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/План ретро после общения с Борисовым.md",
     "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/План.md",
     "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/ИТ проекта.md",
@@ -222,20 +232,13 @@
     "TeamDriver/Retrospective/26.12.11_По проекту РС-У3 замена SKY/Письмо от Баулина.md",
     "TeamDriver/Community Agile/26.12.03_Гант на Sapce и оценка в Красной команде/Summary.md",
     "TeamDriver/ОС от команды по итогам ИС.md",
-    "TeamDriver/Словарь терминов для ИИ 1.md",
-    "TeamDriver/IMG_4360.jpeg",
     "TeamDriver/ИПР/26.11.10_Приёмы для удержания повестки.md",
     "TeamDriver/ИПР/Задачи.md",
     "TeamDriver/DevRel/Kitchen Talk 2026/D84F04EC-7402-46E4-A99B-10974525A38E.PNG",
-    "TeamDriver/Собеседования/26.12.03_Конструктор_Ваймер/План собеседования.md",
-    "TeamDriver/DevRel/Kitchen Talk 2026/Текст письма.md",
     "TeamDriver/DevRel/Kitchen Talk 2026/2F2E9128-F901-4618-9429-93F85CC4ADD6.jpg",
     "TeamDriver/Собеседования/26.12.03_Конструктор_Ваймер/Задача на собес Screenshot.png",
     "TeamDriver/Собеседования/26.12.01_Конструктор_Тищенко/Задача на собес Screenshot.png",
-    "TeamDriver/Собеседования/26.12.03_Конструктор_Ваймер/Первый созвон (инфа от HR).md",
-    "TeamDriver/Собеседования/26.12.03_Конструктор_Ваймер/Резюме.md",
     "TeamDriver/Retrospective/26.11.27_Оценка в человеко-днях_2/IMG_4457.jpg",
-    "TeamDriver/Retrospective/26.11.27_Оценка в человеко-днях_2/IMG_4427.jpg",
-    "TeamDriver/Retrospective/26.11.27_Оценка в человеко-днях_2/IMG_4426.jpg"
+    "TeamDriver/Retrospective/26.11.27_Оценка в человеко-днях_2/IMG_4427.jpg"
   ]
 }
