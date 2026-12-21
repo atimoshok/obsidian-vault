@@ -11,14 +11,12 @@
             "id": "d4dbb39d94d8a76e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Retrospective/26.12.11_По проекту РС-У3 замена SKY/Summary_Ретроспектива_РС-У3.md",
-                "mode": "source",
-                "source": false
+                "file": "Retrospective/26.12.11_По проекту РС-У3 замена SKY/IMG_4666.jpg"
               },
-              "icon": "lucide-file",
-              "title": "Summary_Ретроспектива_РС-У3"
+              "icon": "lucide-image",
+              "title": "IMG_4666"
             }
           },
           {
@@ -186,8 +184,12 @@
   },
   "active": "d4dbb39d94d8a76e",
   "lastOpenFiles": [
-    "Retrospective/26.12.11_По проекту РС-У3 замена SKY/Summary_Запрос от Борисова.md",
+    "Retrospective/26.12.11_По проекту РС-У3 замена SKY/IMG_4665.jpg",
+    "Retrospective/26.12.11_По проекту РС-У3 замена SKY/IMG_4664.jpg",
     "Retrospective/26.12.11_По проекту РС-У3 замена SKY/Summary_Ретроспектива_РС-У3.md",
+    "Retrospective/26.12.11_По проекту РС-У3 замена SKY/IMG_4666.jpg",
+    "Retrospective/26.11.18_Оценка в человеко-днях/IMG_4360.jpeg",
+    "Retrospective/26.12.11_По проекту РС-У3 замена SKY/Summary_Запрос от Борисова.md",
     "Retrospective/26.12.11_По проекту РС-У3 замена SKY/Транскрипция ретроспективы.md",
     "Retrospective/26.12.11_По проекту РС-У3 замена SKY/summary_Ретроспектива_РС-У3.md.markdown",
     "Retrospective/26.12.11_По проекту РС-У3 замена SKY/ИТ проекта.m4a",
@@ -225,13 +227,8 @@
     "DevRel/Kitchen Talk 2026/D84F04EC-7402-46E4-A99B-10974525A38E.PNG",
     "Собеседования/26.12.01_Конструктор_Тищенко/План собеседования.md",
     "Retrospective/26.11.27_Оценка в человеко-днях_2/IMG_4427.jpg",
-    "Retrospective/26.11.27_Оценка в человеко-днях_2/IMG_4426.jpg",
-    "Retrospective/26.11.27_Оценка в человеко-днях_2/IMG_4457.jpg",
     "Собеседования/26.11_Конструктор_Красная/План собеседования.md",
     "Собеседования/26.11_Конструктор_Красная/Сопроводительное.md",
-    "Retrospective/26.10.30_Помощь тестировщику/Full transcript.md",
-    "IMG_4360.jpeg",
-    "Retrospective/26.11.18_Оценка в человеко-днях/Без названия.canvas",
-    "Retrospective/26.10.30_Помощь тестировщику/IMG_4266.jpg"
+    "Retrospective/26.11.18_Оценка в человеко-днях/Без названия.canvas"
   ]
 }
